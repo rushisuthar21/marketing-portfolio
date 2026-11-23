@@ -30,22 +30,33 @@
 </head>
 <body>
 <a class="skip" href="#posters">Skip to content</a>
-<header class="nav-wrap">
-  <nav class="nav container">
-    <a class="logo" href="index.html"><span>RS</span> Rushi Suthar</a>
-    <div class="links" id="site-links">
-      <a href="index.html">Home</a>
-      <a href="#posters">Posters</a>
-      <a href="#motion">Motion</a>
-      <a href="#web">Web &amp; UI</a>
-      <a href="#contact" class="nav-btn">Let’s talk ↗</a>
-    </div>
-    <div class="nav-tools">
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="logo" href="index.html" aria-label="Rushi Suthar, home"><span>RS</span><b class="logo-name">Rushi Suthar</b></a>
+    <nav class="pill" aria-label="Main"><a href="index.html#experience">Work</a><a href="index.html#case-studies">Projects</a><a href="#posters" aria-current="page">Creative</a><a href="index.html#events">Events</a></nav>
+    <div class="hdr-act">
       <button class="theme" type="button" aria-label="Switch to dark theme" aria-pressed="false"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3L17 7M7 17l-1.7 1.7"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.6 8.6 0 1 0 10.7 10.7z"/></svg></button>
-      <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="site-links">☰</button>
+      <button class="mbtn" type="button" aria-expanded="false" aria-controls="ovl"><i aria-hidden="true"></i><span class="lbl"><span class="t-open">Menu</span><span class="t-close">Close</span></span></button>
+      <a class="hdr-talk" href="#contact">Let’s talk</a>
     </div>
-  </nav>
+  </div>
 </header>
+<div class="ovl" id="ovl" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+  <div class="ovl-in">
+    <nav class="ovl-nav" aria-label="All sections"><div class="og"><h3>This page</h3><a href="#posters" style="--i:0"><span>Posters</span><small>Events and product ads</small></a><a href="#motion" style="--i:1"><span>Motion</span><small>Square animations</small></a><a href="#web" style="--i:2"><span>Web & UI</span><small>Store and prototypes</small></a></div><div class="og"><h3>Marketing</h3><a href="index.html#experience" style="--i:3"><span>Experience</span><small>Roles and results</small></a><a href="index.html#case-studies" style="--i:4"><span>Case studies</span><small>The numbers behind the work</small></a><a href="index.html#impact" style="--i:5"><span>Impact</span><small>A live sample dashboard</small></a></div><div class="og"><h3>More</h3><a href="index.html#events" style="--i:6"><span>Events</span><small>Meeting people in person</small></a><a href="index.html#certifications" style="--i:7"><span>Certifications</span><small>Proof of learning</small></a><a href="index.html#recommendations" style="--i:8"><span>Recommendations</span><small>What people say</small></a></div></nav>
+    <aside class="ovl-card" style="--i:9">
+      <h3>Let’s build something worth clicking.</h3>
+      <p>Strategy, creative, web and performance, from one person.</p>
+      <div class="ovl-links">
+        <a href="mailto:sutharrushi88@gmail.com">sutharrushi88@gmail.com</a>
+        <a href="tel:+14168906307">+1 416 890 6307</a>
+        <a href="https://www.linkedin.com/in/rushi-suthar/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="Rushi-Suthar-Resume.pdf" download>Download resume</a>
+      </div>
+      <small>Toronto, Ontario</small>
+    </aside>
+  </div>
+</div>
 
 <main id="main">
 <section class="hero-wrap studio"><div class="hero container">
@@ -147,5 +158,6 @@
 <footer><div class="container"><span>© 2026 Rushi Suthar</span><span>Built around growth.</span></div></footer>
 <script src="design.js" defer></script>
 <script src="script.js" defer></script>
+<script src="nav.js" defer></script>
 </body>
 </html>

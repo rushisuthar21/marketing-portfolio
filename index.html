@@ -31,25 +31,33 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="nav-wrap">
-  <nav class="nav container">
-    <a class="logo" href="#home"><span>RS</span> Rushi Suthar</a>
-    <div class="links" id="site-links">
-      <a href="#experience">Experience</a>
-      <a href="#case-studies">Case Studies</a>
-      <a href="design.html">Creativeness</a>
-      <a href="#tools">Tools</a>
-      <a href="#certifications">Certifications</a>
-      <a href="#impact">Impact</a>
-      <a href="#recommendations">Recommendations</a>
-      <a href="#contact" class="nav-btn">Let's talk ↗</a>
-    </div>
-    <div class="nav-tools">
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="logo" href="#home" aria-label="Rushi Suthar, home"><span>RS</span><b class="logo-name">Rushi Suthar</b></a>
+    <nav class="pill" aria-label="Main"><a href="#experience" data-s="experience">Work</a><a href="#case-studies" data-s="case-studies">Projects</a><a href="design.html">Creative</a><a href="#events" data-s="events">Events</a></nav>
+    <div class="hdr-act">
       <button class="theme" type="button" aria-label="Switch to dark theme" aria-pressed="false"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3L17 7M7 17l-1.7 1.7"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.6 8.6 0 1 0 10.7 10.7z"/></svg></button>
-      <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="site-links">☰</button>
+      <button class="mbtn" type="button" aria-expanded="false" aria-controls="ovl"><i aria-hidden="true"></i><span class="lbl"><span class="t-open">Menu</span><span class="t-close">Close</span></span></button>
+      <a class="hdr-talk" href="#contact">Let’s talk</a>
     </div>
-  </nav>
+  </div>
 </header>
+<div class="ovl" id="ovl" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+  <div class="ovl-in">
+    <nav class="ovl-nav" aria-label="All sections"><div class="og"><h3>Work</h3><a href="#experience" style="--i:0"><span>Experience</span><small>Roles and results</small></a><a href="#case-studies" style="--i:1"><span>Case studies</span><small>The numbers behind the work</small></a><a href="#impact" style="--i:2"><span>Impact</span><small>A live sample dashboard</small></a></div><div class="og"><h3>Creative</h3><a href="design.html" style="--i:3"><span>Design work</span><small>Posters, motion, prototypes</small></a><a href="#events" style="--i:4"><span>Events</span><small>Meeting people in person</small></a></div><div class="og"><h3>Credentials</h3><a href="#tools" style="--i:5"><span>Tools</span><small>What I work with</small></a><a href="#certifications" style="--i:6"><span>Certifications</span><small>Proof of learning</small></a><a href="#recommendations" style="--i:7"><span>Recommendations</span><small>What people say</small></a></div></nav>
+    <aside class="ovl-card" style="--i:9">
+      <h3>Let’s build something worth clicking.</h3>
+      <p>Strategy, creative, web and performance, from one person.</p>
+      <div class="ovl-links">
+        <a href="mailto:sutharrushi88@gmail.com">sutharrushi88@gmail.com</a>
+        <a href="tel:+14168906307">+1 416 890 6307</a>
+        <a href="https://www.linkedin.com/in/rushi-suthar/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="Rushi-Suthar-Resume.pdf" download>Download resume</a>
+      </div>
+      <small>Toronto, Ontario</small>
+    </aside>
+  </div>
+</div>
 
 <main id="main"><span id="home"></span>
 <section class="hero-wrap"><div class="hero container">
@@ -358,6 +366,66 @@
   <div class="teaser-cta"><a href="design.html" class="btn primary">See all creative work</a></div>
 </section>
 
+<section id="events" class="section dark events">
+<div class="container">
+  <div class="label">Events &amp; community</div>
+  <div class="section-intro">
+    <h2>I show up to<br><em>meet people.</em></h2>
+    <p>Tech events are where I learn fast, help where I can and meet the people building things. Here are two I volunteered at with Google Developer Groups in Toronto.</p>
+  </div>
+
+  <article class="ev">
+    <div class="ev-head">
+      <div>
+        <span class="ev-role">Volunteer</span>
+        <h3>Build with AI: Code the Cup Hackathon</h3>
+        <p class="ev-by">Hosted by GDG Toronto · organised by Hiral Thaker and Solomon Hsu</p>
+      </div>
+      <p>Teams had a short window to collaborate, solve problems and show off AI-powered ideas, and it was great to watch it come together. I also enjoyed the networking, the conversations with mentors and, of course, the FIFA-themed swag.</p>
+    </div>
+    <div class="row">
+      <button class="ph" style="--ar:0.75;--pos:center" data-lb="assets/events/cup-welcome.webp" data-alt="Welcome screen at Code the Cup Hackathon" aria-label="View full size: Welcome screen at Code the Cup Hackathon"><img src="assets/events/sm/cup-welcome.webp" alt="Welcome screen at Code the Cup Hackathon" loading="lazy" decoding="async"><span>Welcome screen at Code the Cup Hackathon</span></button>
+      <button class="ph" style="--ar:1.05;--pos:center 30%" data-lb="assets/events/cup-team.webp" data-alt="The volunteer crew at Code the Cup" aria-label="View full size: The volunteer crew at Code the Cup"><img src="assets/events/sm/cup-team.webp" alt="The volunteer crew at Code the Cup" loading="lazy" decoding="async"><span>The volunteer crew at Code the Cup</span></button>
+      <button class="ph" style="--ar:0.95;--pos:center" data-lb="assets/events/cup-swag.webp" data-alt="Volunteer shirt, name tag and swag" aria-label="View full size: Volunteer shirt, name tag and swag"><img src="assets/events/sm/cup-swag.webp" alt="Volunteer shirt, name tag and swag" loading="lazy" decoding="async"><span>Volunteer shirt, name tag and swag</span></button>
+    </div>
+  </article>
+
+  <article class="ev">
+    <div class="ev-head">
+      <div>
+        <span class="ev-role">Lab support</span>
+        <h3>GDG DevFest 2025 Toronto</h3>
+        <p class="ev-by">GDG Cloud Toronto · Google Cloud, AI, machine learning and developer tools</p>
+      </div>
+      <p>A full day of learning, hands-on building and community. I supported two labs: the Gemini Enterprise lab on deploying secure, agent-based AI on Google Cloud, and the Vibe Coding lab on Google Workspace APIs. I helped debug live issues, set up data connections and make sure everyone left with something working.</p>
+    </div>
+    <div class="row">
+      <button class="ph" style="--ar:0.75;--pos:center" data-lb="assets/events/devfest-robot2.webp" data-alt="With the delivery robot at DevFest" aria-label="View full size: With the delivery robot at DevFest"><img src="assets/events/sm/devfest-robot2.webp" alt="With the delivery robot at DevFest" loading="lazy" decoding="async"><span>With the delivery robot at DevFest</span></button>
+      <button class="ph" style="--ar:1.48;--pos:center 35%" data-lb="assets/events/devfest-pose.webp" data-alt="At the DevFest photo wall" aria-label="View full size: At the DevFest photo wall"><img src="assets/events/sm/devfest-pose.webp" alt="At the DevFest photo wall" loading="lazy" decoding="async"><span>At the DevFest photo wall</span></button>
+      <button class="ph" style="--ar:1.375;--pos:center 30%" data-lb="assets/events/devfest-android.webp" data-alt="With the Android mascot at DevFest" aria-label="View full size: With the Android mascot at DevFest"><img src="assets/events/sm/devfest-android.webp" alt="With the Android mascot at DevFest" loading="lazy" decoding="async"><span>With the Android mascot at DevFest</span></button>
+    </div>
+    <div class="row row2">
+      <button class="ph" style="--ar:1.4;--pos:center" data-lb="assets/events/devfest-cert.webp" data-alt="DevFest 2025 certificate of participation" aria-label="View full size: DevFest 2025 certificate of participation"><img src="assets/events/sm/devfest-cert.webp" alt="DevFest 2025 certificate of participation" loading="lazy" decoding="async"><span>DevFest 2025 certificate of participation</span></button>
+      <div class="people">
+        <h4>The best part was the people</h4>
+        <p>I met developers, students, professionals and speakers, swapped experiences and left with new perspectives. Three talks stood out:</p>
+        <ul>
+          <li><b>Naveen Nigam</b><span>Head of Developer Ecosystems, Google Americas. AMA on AI and building a career.</span></li>
+          <li><b>Ugo U.</b><span>Senior Solutions Architect, Google. Cloud architecture and enterprise innovation.</span></li>
+          <li><b>Jeremy Wilken</b><span>Google Developer Expert. Trending technologies, explained clearly.</span></li>
+        </ul>
+        <p class="people-note">Lab guides: Punit Solanki (GDE) and Mohammad Al-Ansari (Google Workspace DevRel).</p>
+      </div>
+    </div>
+  </article>
+
+  <div class="ev-cta">
+    <p>Heading to the next one? Come say hi.</p>
+    <a href="https://www.linkedin.com/in/rushi-suthar/" target="_blank" rel="noopener" class="btn primary">Connect on LinkedIn ↗</a>
+  </div>
+</div>
+</section>
+
 <section id="tools" class="section toolkit">
 <div class="container">
   <div class="label">Tools used</div>
@@ -512,7 +580,16 @@
 </section>
 </main>
 
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Full size photo" hidden>
+  <button class="lb-x" aria-label="Close">✕</button>
+  <button class="lb-p" aria-label="Previous">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-n" aria-label="Next">›</button>
+</div>
+
 <footer><div class="container"><span>© 2026 Rushi Suthar</span><span>Built around growth.</span></div></footer>
 <script src="script.js" defer></script>
+<script src="nav.js" defer></script>
+<script src="events.js" defer></script>
 </body>
 </html>
