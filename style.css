@@ -147,7 +147,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--amber);outline-offs
 .recommendation-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .recommendation{background:#fff;border:1px solid rgba(28,47,52,.08);border-radius:24px;padding:28px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .4s,box-shadow .4s}
 .recommendation:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 26px 60px rgba(11,30,34,.14)}
-.recommendation:last-child{grid-column:1/-1}
+.recommendation:last-child:nth-child(odd){grid-column:1/-1}
 .recommendation.featured{background:var(--ink);color:#fff;border-color:var(--ink)}
 .recommendation.featured .rec-person span{color:#9fb8b3}
 .rec-top{font-size:13px;font-weight:600;color:var(--coral)}
@@ -896,3 +896,11 @@ body.has-cursor .ovl a,body.has-cursor .hdr a,body.has-cursor .hdr button{cursor
   .ovl{clip-path:none;opacity:0;transition:opacity .2s}.ovl.open{opacity:1}
   .og a,.ovl-card{opacity:1;transform:none;transition:none}
 }
+
+
+/* ---------- 6. Case study media (AI workflow project) ---------- */
+.study-media{display:grid;grid-template-columns:1fr;gap:22px;margin-top:26px;align-items:start}
+.study-media figure{margin:0;min-width:0}
+.study-media a{display:block;border:1.5px solid var(--edge);border-radius:14px;overflow:hidden;background:#fff;cursor:zoom-in}
+.study-media img{display:block;width:100%;height:auto}
+.study-media figcaption{margin-top:8px;font-size:12px;color:var(--muted)}

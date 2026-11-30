@@ -73,7 +73,7 @@
     <div class="proof">
       <div><b>78%</b><small>organic traffic growth</small></div>
       <div><b>1.5+ yrs</b><small>digital marketing experience</small></div>
-      <div><b>Full Stack</b><small>web development background</small></div>
+      <div><b>7+</b><small>client verticals served</small></div>
     </div>
     <div class="design-tags verticals-tags"><span>Restaurant</span><span>Home Services</span><span>B2B</span><span>B2C</span></div>
   </div>
@@ -98,7 +98,7 @@
 </div></section>
 
 <div class="ticker"><div class="ticker-track">
-  <span>SEARCH STRATEGY</span>✦<span>PAID MEDIA</span>✦<span>CONTENT CREATION</span>✦<span>SEO</span>✦<span>WORDPRESS & SHOPIFY</span>✦<span>ANALYTICS</span>✦<span>GRAPHIC DESIGN</span>✦<span>MOTION</span>✦<span>BRANDING</span>✦
+  <span>SEARCH STRATEGY</span>✦<span>PAID MEDIA</span>✦<span>CONTENT CREATION</span>✦<span>SEO</span>✦<span>WORDPRESS & SHOPIFY</span>✦<span>ANALYTICS</span>✦<span>AI AUTOMATION</span>✦<span>GRAPHIC DESIGN</span>✦<span>MOTION</span>✦<span>BRANDING</span>✦
   <span>SEARCH STRATEGY</span>✦<span>PAID MEDIA</span>✦<span>CONTENT OPTIMIZATION</span>✦<span>LOCAL SEO</span>✦
 </div></div>
 
@@ -190,15 +190,69 @@
   <div class="label">Case studies</div>
   <div class="section-intro">
     <h2>Problem, process,<br><em>proof.</em></h2>
-    <p>Four projects from my SEO, paid media and web work. Each one shows what the problem was, what I did and what changed.</p>
+    <p>Five projects from my marketing automation, SEO, paid media and web work. Each one shows what the problem was, what I did and what changed.</p>
   </div>
 
   <div class="study-list">
 
-    <!-- Case study 1: Ecommerce SEO and page speed -->
+    <!-- Case study 1: AI lead email workflow (personal project) -->
     <article class="study reveal">
       <header class="study-head">
         <span class="study-num">01</span>
+        <div class="study-title">
+          <span class="category">Marketing Automation · AI · Lead Follow-up</span>
+          <h3>An AI sales email agent with a human approval step</h3>
+          <h4>Personal project · built in n8n with Google Sheets, Gmail and Gemini</h4>
+          <span class="study-badge">Personal project</span>
+        </div>
+        <div class="study-metrics">
+          <div><strong>2 agents</strong><span>one drafts, one revises</span></div>
+          <div><strong>Human OK</strong><span>required before any email is sent</span></div>
+        </div>
+      </header>
+      <div class="study-body">
+        <div>
+          <h5>Problem</h5>
+          <p>Following up with new leads quickly matters, but AI-written outreach can go out with a wrong or off-brand message. The goal was fast, personal replies without losing control of what gets sent.</p>
+        </div>
+        <div>
+          <h5>What I did</h5>
+          <ul>
+            <li>Mapped the full workflow first, then built it step by step in n8n</li>
+            <li>Connected a lead intake form to a Google Sheets CRM that stores every submission</li>
+            <li>Built a Gemini sales email agent that drafts a personalized email and refers to past project results from the sheet</li>
+            <li>Sent each draft to Gmail for approval, with a text classifier that reads the reply and routes it as approved or denied</li>
+            <li>Added a revision agent that rewrites denied drafts using the feedback and sends them back for review, until approved</li>
+            <li>Used a structured output parser to keep the AI responses clean and consistent</li>
+          </ul>
+        </div>
+        <div class="study-result">
+          <h5>Deliverable</h5>
+          <p>A working end-to-end workflow: lead form to CRM to AI draft to human approval to sent email, with a built-in revision loop.</p>
+        </div>
+      </div>
+      <div class="study-media">
+        <figure>
+          <a href="assets/projects/ai-lead-workflow-logic.webp" target="_blank" rel="noopener" aria-label="Open the workflow logic diagram full size"><img src="assets/projects/ai-lead-workflow-logic.webp" width="1536" height="388" alt="Workflow logic: lead submitted via form, saved in Google Sheets, personalized email generated with Gemini AI, human review via Gmail approval, then a decision to send the email or send it to AI revision" loading="lazy" decoding="async"></a>
+          <figcaption>Workflow logic: draft, review, decide, revise or send</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/projects/ai-lead-process.webp" target="_blank" rel="noopener" aria-label="Open the process diagram full size"><img src="assets/projects/ai-lead-process.webp" width="1536" height="614" alt="Process diagram in swimlanes: lead, automation workflow, AI agent, human reviewer and email system, with the approval loop and revision agent" loading="lazy" decoding="async"></a>
+          <figcaption>Process diagram: who does what at each step</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/projects/ai-lead-n8n.webp" target="_blank" rel="noopener" aria-label="Open the n8n build full size"><img src="assets/projects/ai-lead-n8n.webp" width="1340" height="480" alt="The finished n8n workflow with form trigger, Google Sheets, Sales Email Agent, human-in-the-loop Gmail step, text classifier, revision agent and Gmail send" loading="lazy" decoding="async"></a>
+          <figcaption>The finished build in n8n. Select any image to enlarge.</figcaption>
+        </figure>
+      </div>
+      <div class="exp-tags"><i>n8n</i><i>Google Gemini</i><i>Google Sheets</i><i>Gmail</i><i>Structured output</i></div>
+    </article>
+
+
+    <!-- Case study 2: Ecommerce SEO and page speed -->
+    <article class="study reveal">
+      <header class="study-head">
+        <span class="study-num">02</span>
         <div class="study-title">
           <span class="category">SEO · Technical SEO · Ecommerce</span>
           <h3>Speeding up an ecommerce site and ranking in the top 5</h3>
@@ -232,10 +286,10 @@
       <div class="exp-tags"><i>SEMrush</i><i>Yoast</i><i>WordPress</i><i>Link building</i><i>Page speed</i></div>
     </article>
 
-    <!-- Case study 2: Organic traffic growth -->
+    <!-- Case study 3: Organic traffic growth -->
     <article class="study reveal">
       <header class="study-head">
-        <span class="study-num">02</span>
+        <span class="study-num">03</span>
         <div class="study-title">
           <span class="category">SEO · Content · Link building</span>
           <h3>Growing organic traffic 78% in 2–3 months</h3>
@@ -269,10 +323,10 @@
       <div class="exp-tags"><i>SEMrush</i><i>HubSpot</i><i>Yoast</i><i>Asana</i><i>Blog writing</i></div>
     </article>
 
-    <!-- Case study 3: Google Ads launch strategy (strategy and setup, no live results claimed) -->
+    <!-- Case study 4: Google Ads launch strategy (strategy and setup, no live results claimed) -->
     <article class="study reveal">
       <header class="study-head">
-        <span class="study-num">03</span>
+        <span class="study-num">04</span>
         <div class="study-title">
           <span class="category">Paid Media · Google Ads · Lead Generation</span>
           <h3>Google Ads launch strategy for a premium renovation contractor</h3>
@@ -311,10 +365,10 @@
       <div class="exp-tags"><i>Google Ads</i><i>Google Analytics 4</i><i>Tag Manager</i><i>Keyword research</i><i>Conversion tracking</i></div>
     </article>
 
-    <!-- Case study 4: Website rebuild and social content -->
+    <!-- Case study 5: Website rebuild and social content -->
     <article class="study reveal">
       <header class="study-head">
-        <span class="study-num">04</span>
+        <span class="study-num">05</span>
         <div class="study-title">
           <span class="category">Web · WordPress · Social Content</span>
           <h3>Rebuilding a company website and its social content system</h3>
@@ -560,7 +614,7 @@
   <div class="label">Recommendations</div>
   <div class="section-intro">
     <h2>What people I worked with<br><em>had to say.</em></h2>
-    <p>Five LinkedIn recommendations from managers, teammates and senior colleagues across marketing, SEO and creative work.</p>
+    <p>Eight LinkedIn recommendations from managers, teammates and event organizers across marketing, SEO, creative and community work.</p>
   </div>
 
   <div class="recommendation-grid">
@@ -572,7 +626,7 @@
 
     <article class="recommendation reveal">
       <div class="rec-top"><span>LinkedIn, Manager</span><b>02</b></div>
-      <blockquote>“His keen eye for detail and ability to translate ideas into functional, engaging web content...”</blockquote>
+      <blockquote>“Rushi played a crucial part in working on our website, displaying both creativity and technical skill in every task.”</blockquote>
       <div class="rec-person"><strong>Leena Sultani</strong><span>Marketing & Sales Strategist · Sultani Marketing</span></div>
     </article>
 
@@ -593,10 +647,28 @@
       <blockquote>“His proactive approach, quick learning, and effective collaboration significantly benefited our team.”</blockquote>
       <div class="rec-person"><strong>Hardik Kateliya</strong><span>Digital Marketing Specialist</span></div>
     </article>
+
+    <article class="recommendation reveal">
+      <div class="rec-top"><span>LinkedIn, Design Lead</span><b>06</b></div>
+      <blockquote>“Rushi was able to transform abstract ideas into compelling visual designs that resonate with the audience.”</blockquote>
+      <div class="rec-person"><strong>Chirag Bansal</strong><span>AI Software Engineer · Former GDG President</span></div>
+    </article>
+
+    <article class="recommendation reveal">
+      <div class="rec-top"><span>LinkedIn, Manager</span><b>07</b></div>
+      <blockquote>“Proactive, reliable and creative. His designs were visually appealing and matched our event goals.”</blockquote>
+      <div class="rec-person"><strong>Monisha R.</strong><span>Software Engineer · GDG Lead</span></div>
+    </article>
+
+    <article class="recommendation reveal">
+      <div class="rec-top"><span>LinkedIn, Event team</span><b>08</b></div>
+      <blockquote>“Quick-thinking tech support who solved issues on the spot and showed real initiative and reliability under pressure.”</blockquote>
+      <div class="rec-person"><strong>Hiral Thaker</strong><span>Digital Designer · Code the Cup organizer</span></div>
+    </article>
   </div>
 
   <div class="recommendation-foot">
-    <span>5 recommendations</span>
+    <span>8 recommendations</span>
     <a href="https://www.linkedin.com/in/rushi-suthar/" target="_blank" rel="noopener">View LinkedIn profile ↗</a>
   </div>
 </section>
